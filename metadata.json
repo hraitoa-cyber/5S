@@ -1,0 +1,8 @@
+{
+  "name": " 5S. BANGKOK AI-TOA",
+  "description": "ระบบตรวจประเมินกิจกรรม 5ส. ภาษาไทย-ญี่ปุ่น (5S監査管理システム)",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
